@@ -34,8 +34,7 @@
     "php": ">=5.5.0",
     "ext-ctype": "*",
     "ext-filter": "*",
-    "ext-hash": "*",
-    "phpmailer/phpmailer": "^6.9.1"
+    "ext-hash": "*"
   },
   "require-dev": {
     "dealerdirect/phpcodesniffer-composer-installer": "^1.0",
